@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xem Video — Tìm về Ba Chúc</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/plyr@3.8.5/dist/plyr.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="card watch">
+      <header class="bar">
+        <a href="index.html">← Trang chủ</a>
+        <span>Tìm về Ba Chúc</span>
+      </header>
+
+      <div class="player-box">
+        <!-- Dán link trực tiếp của tệp video trên Backblaze B2 vào thuộc tính src bên dưới -->
+        <video class="player" playsinline controls crossorigin="anonymous" poster="">
+          <source src="https://f005.backblazeb2.com/file/ten-bucket-cua-ban/ten-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <footer class="bar">
+        <span>Tổ 4 - 10B8</span>
+        <span>Stream</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/plyr@3.8.5/dist/plyr.polyfilled.min.js"></script>
+  <script>
+    new Plyr(".player", {
+      controls: [
+        "play-large",
+        "play",
+        "progress",
+        "current-time",
+        "duration",
+        "mute",
+        "volume",
+        "settings",
+        "pip",
+        "fullscreen"
+      ],
+      settings: ["speed"],
+      speed: { selected: 1, options: [0.75, 1, 1.25, 1.5, 2] }
+    });
+  </script>
+</body>
+</html>
